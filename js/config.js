@@ -1,6 +1,6 @@
 // Configuration for Gemini API - Replace with your actual API key
-const GEMINI_API_KEY = 'AIzaSyAvvKwdQMvgl-8kMRURiBeG5-Sjai5fEFc'; // ⚠️ Replace this with your actual Gemini API key
-const GEMINI_API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
+// const GEMINI_API_KEY = 'AIzaSyAvvKwdQMvgl-8kMRURiBeG5-Sjai5fEFc'; // ⚠️ Replace this with your actual Gemini API key
+// const GEMINI_API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
 
 // Add this after your existing GEMINI_API_KEY configuration
 /*const WHATSAPP_CONFIG = {
@@ -8,6 +8,12 @@ const GEMINI_API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/
     apiKey: 'YOUR_CALLMEBOT_API_KEY', // Client gets this from CallMeBot setup
     enabled: true // Set to false during testing
 };*/
+
+import dotenv from 'dotenv';
+dotenv.config();
+
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
+const GEMINI_API_URL = process.env.GEMINI_API_URL;
 
 const EMAIL_CONFIG = {
     serviceId: 'service_gmj21bo',
